@@ -1,0 +1,6 @@
+[![Build Status](https://travis-ci.org/neilime/geshi-twig-extension.svg?branch=master)](https://travis-ci.org/neilime/geshi-twig-extension)
+[![Coverage Status](https://coveralls.io/repos/github/neilime/geshi-twig-extension/badge.svg)](https://coveralls.io/github/neilime/geshi-twig-extension)
+[![Latest Stable Version](https://poser.pugx.org/neilime/geshi-twig-extension/v/stable)](https://packagist.org/packages/neilime/geshi-twig-extension)
+[![Total Downloads](https://poser.pugx.org/neilime/geshi-twig-extension/downloads)](https://packagist.org/packages/neilime/geshi-twig-extension)
+[![License](https://poser.pugx.org/neilime/geshi-twig-extension/license)](https://packagist.org/packages/neilime/geshi-twig-extension)
+[![Beerpay](https://beerpay.io/neilime/geshi-twig-extension/badge.svg)](https://beerpay.io/neilime/geshi-twig-extension) 
